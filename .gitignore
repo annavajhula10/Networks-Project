@@ -1,0 +1,19 @@
+# Compiled binaries & object files
+tracker
+peer
+peer1/
+peer2/
+peer3/
+*.o
+*.out
+
+# Demo & runtime directories
+demo/
+demo_final/
+live_demo/
+torrents/
+cache/
+shared/
+sconfig
+clientThreadConfig.cfg
+serverThreadConfig.cfg
